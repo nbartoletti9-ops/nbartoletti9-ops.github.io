@@ -1,0 +1,8 @@
+[{
+  "relation": ["delegate_permission/common.handle_all_urls"],
+  "target": {
+    "namespace": "android_app",
+    "package_name": "it.perfectsetting.app",
+    "sha256_cert_fingerprints": ["09:24:E2:9C:95:AB:D4:BB:F6:97:30:E1:EA:91:17:79:0A:01:22:CB:89:CD:34:06:59:D0:85:86:DB:22:7C:3A"]
+  }
+}]
